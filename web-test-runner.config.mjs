@@ -13,6 +13,12 @@ export default {
           const result = await transform(context.body, {
             loader: 'ts',
             sourcemap: 'inline',
+            tsconfigRaw: JSON.stringify({
+              compilerOptions: {
+                experimentalDecorators: true,
+                useDefineForClassFields: false,
+              },
+            }),
           })
           return { body: result.code, headers: { 'content-type': 'application/javascript' } }
         }
