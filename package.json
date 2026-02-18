@@ -30,7 +30,7 @@
     "test:watch": "web-test-runner --watch",
     "lint": "eslint src/",
     "typecheck": "tsc --noEmit",
-    "tokens": "tsx src/tokens/extract.ts && tsx src/tokens/transform.ts"
+    "tokens": "tsx src/tokens/extract.ts && tsx src/tokens/transform-cli.ts"
   },
   "keywords": [
     "design-system",
