@@ -39,6 +39,14 @@
     "mellow"
   ],
   "license": "UNLICENSED",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
   "dependencies": {
     "@lit/react": "^1.0.8",
     "lit": "^3.3.2"
@@ -47,10 +55,12 @@
     "@esm-bundle/chai": "^4.3.4-fix.0",
     "@open-wc/testing": "^4.0.0",
     "@storybook/web-components-vite": "^10.2.10",
+    "@types/react": "^19.2.14",
     "@web/test-runner": "^0.20.2",
     "@web/test-runner-playwright": "^0.11.1",
     "esbuild": "^0.27.3",
     "eslint": "^10.0.0",
+    "react": "^19.2.4",
     "storybook": "^10.2.10",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
