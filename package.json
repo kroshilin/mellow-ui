@@ -1,0 +1,57 @@
+{
+  "name": "@mellow/ds",
+  "version": "0.1.0",
+  "description": "Mellow Design System — Web Components built with Lit",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens": "./dist/tokens/generated/tokens.css",
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*",
+    "!dist/**/*.stories.*"
+  ],
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "build:storybook": "storybook build",
+    "test": "web-test-runner",
+    "test:watch": "web-test-runner --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "tokens": "tsx src/tokens/extract.ts && tsx src/tokens/transform.ts"
+  },
+  "keywords": [
+    "design-system",
+    "web-components",
+    "lit",
+    "mellow"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@lit/react": "^1.0.8",
+    "lit": "^3.3.2"
+  },
+  "devDependencies": {
+    "@esm-bundle/chai": "^4.3.4-fix.0",
+    "@open-wc/testing": "^4.0.0",
+    "@storybook/web-components-vite": "^10.2.10",
+    "@web/test-runner": "^0.20.2",
+    "eslint": "^10.0.0",
+    "storybook": "^10.2.10",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
