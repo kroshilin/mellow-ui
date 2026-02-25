@@ -1,0 +1,5 @@
+export { MellowTabs } from './tabs.js'
+export type { TabsSize } from './tabs.js'
+export { MellowTab } from './tab.js'
+export type { TabConfiguration } from './tab.js'
+export { MellowTabPanel } from './tab-panel.js'

@@ -5,3 +5,5 @@ dist/
 storybook-static/
 coverage/
 src/tokens/generated/
+.idea
+debug-storybook.log

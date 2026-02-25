@@ -1,0 +1,74 @@
+/* Mellow Design System — Corporate Fonts
+   Import: @mellow.io/ds/fonts */
+
+/* ---- Suisse Int'l ---- */
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-RegularItalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Suisse Int\'l';
+  src: url('./woff2/SuisseIntl-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ---- PP Neue World ---- */
+
+@font-face {
+  font-family: 'PP Neue World';
+  src: url('./woff2/PPNeueWorld-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---- Apply globally ---- */
+
+:root {
+  --mellow-typography-font-family-body: 'Suisse Int\'l', system-ui, sans-serif;
+  --mellow-typography-font-family-header: 'Suisse Int\'l', system-ui, sans-serif;
+  --mellow-typography-font-family-accent: 'PP Neue World', serif;
+}
+
+body {
+  font-family: var(--mellow-typography-font-family-body);
+}

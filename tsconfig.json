@@ -18,5 +18,5 @@
     "isolatedModules": true
   },
   "include": ["src/**/*.ts"],
-  "exclude": ["src/**/*.test.ts", "src/**/*.stories.ts"]
+  "exclude": ["src/**/*.test.ts", "src/**/*.stories.ts", "src/**/generate-*.ts"]
 }

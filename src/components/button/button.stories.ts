@@ -12,7 +12,7 @@ const meta: Meta = {
     },
     size: {
       control: 'select',
-      options: ['sm', 'md', 'lg'],
+      options: ['xs', 'md', 'xl'],
     },
     disabled: { control: 'boolean' },
     loading: { control: 'boolean' },
@@ -41,7 +41,7 @@ export const Secondary: Story = {
   args: { variant: 'secondary' },
   render: (args) => html`
     <mellow-button variant=${args.variant} size=${args.size} ?disabled=${args.disabled} ?loading=${args.loading}>
-      Secondary
+      Button
     </mellow-button>
   `,
 }
@@ -50,7 +50,7 @@ export const Brand: Story = {
   args: { variant: 'brand' },
   render: (args) => html`
     <mellow-button variant=${args.variant} size=${args.size} ?disabled=${args.disabled} ?loading=${args.loading}>
-      Brand
+      Button
     </mellow-button>
   `,
 }
@@ -59,7 +59,7 @@ export const Link: Story = {
   args: { variant: 'link' },
   render: (args) => html`
     <mellow-button variant=${args.variant} size=${args.size} ?disabled=${args.disabled} ?loading=${args.loading}>
-      Link
+      Button
     </mellow-button>
   `,
 }
@@ -78,9 +78,9 @@ export const AllVariants: Story = {
 export const Sizes: Story = {
   render: () => html`
     <div style="display: flex; align-items: center; gap: 1rem;">
-      <mellow-button size="sm">Small</mellow-button>
-      <mellow-button size="md">Medium</mellow-button>
-      <mellow-button size="lg">Large</mellow-button>
+      <mellow-button size="xs">XS 32</mellow-button>
+      <mellow-button size="md">M 42</mellow-button>
+      <mellow-button size="xl">XL 52</mellow-button>
     </div>
   `,
 }
@@ -126,6 +126,31 @@ export const WithIcons: Story = {
         <svg slot="icon-start" width="20" height="20" viewBox="0 0 20 20" fill="none">
           <path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
+      </mellow-button>
+    </div>
+  `,
+}
+
+export const IconSizes: Story = {
+  render: () => html`
+    <div style="display: flex; align-items: center; gap: 1rem;">
+      <mellow-button size="xs">
+        <svg slot="icon-start" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        XS Icon
+      </mellow-button>
+      <mellow-button size="md">
+        <svg slot="icon-start" width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        M Icon
+      </mellow-button>
+      <mellow-button size="xl">
+        <svg slot="icon-start" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        XL Icon
       </mellow-button>
     </div>
   `,

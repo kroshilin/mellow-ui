@@ -33,9 +33,14 @@ describe('mellow-button', () => {
     expect(el.variant).to.equal('link')
   })
 
-  it('reflects size attribute', async () => {
-    const el = await fixture<MellowButton>(html`<mellow-button size="lg">Test</mellow-button>`)
-    expect(el.size).to.equal('lg')
+  it('reflects xs size attribute', async () => {
+    const el = await fixture<MellowButton>(html`<mellow-button size="xs">Test</mellow-button>`)
+    expect(el.size).to.equal('xs')
+  })
+
+  it('reflects xl size attribute', async () => {
+    const el = await fixture<MellowButton>(html`<mellow-button size="xl">Test</mellow-button>`)
+    expect(el.size).to.equal('xl')
   })
 
   it('disables the native button when disabled', async () => {

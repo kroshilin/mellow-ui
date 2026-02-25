@@ -11,43 +11,47 @@ export const buttonStyles = css`
     justify-content: center;
     position: relative;
     border: none;
-    border-radius: var(--mellow-radius-2, 8px);
     cursor: pointer;
-    font-family: var(--mellow-font-family-body, system-ui, sans-serif);
+    font-family: var(--mellow-typography-font-family-body, 'Suisse Int\\'l', system-ui, sans-serif);
     font-weight: var(--mellow-font-weight-regular, 400);
-    line-height: var(--mellow-line-height-md, 22px);
     text-align: center;
     letter-spacing: 0;
     transition: background-color 150ms ease;
   }
 
   button:focus-visible {
-    outline: 2px solid var(--mellow-colors-primary-mellow-orange, #FF6F23);
+    outline: 2px solid var(--mellow-colors-primary-mellow-orange, #ff6f23);
     outline-offset: 2px;
   }
 
   /* ---- Sizes ---- */
 
-  :host([size='sm']) button {
-    height: 34px;
+  :host([size='xs']) button {
+    height: 32px;
     padding: 0 var(--mellow-space-3, 12px);
-    font-size: var(--mellow-font-size-sm, 14px);
-    gap: var(--mellow-space-1, 4px);
+    font-size: var(--mellow-font-size-14, 14px);
+    line-height: var(--mellow-line-height-18, 18px);
+    gap: var(--mellow-space-2, 8px);
+    border-radius: var(--mellow-radius-1-5, 6px);
   }
 
   button,
   :host([size='md']) button {
     height: 42px;
     padding: 0 var(--mellow-space-5, 20px);
-    font-size: var(--mellow-font-size-md, 16px);
+    font-size: var(--mellow-font-size-16, 16px);
+    line-height: var(--mellow-line-height-22, 22px);
     gap: var(--mellow-space-2, 8px);
+    border-radius: var(--mellow-radius-2, 8px);
   }
 
-  :host([size='lg']) button {
-    height: 50px;
+  :host([size='xl']) button {
+    height: 52px;
     padding: 0 var(--mellow-space-6, 24px);
-    font-size: var(--mellow-font-size-lg, 18px);
+    font-size: var(--mellow-font-size-18, 18px);
+    line-height: var(--mellow-line-height-24, 24px);
     gap: var(--mellow-space-2, 8px);
+    border-radius: var(--mellow-radius-2-5, 10px);
   }
 
   /* ---- Variants ---- */
@@ -118,10 +122,30 @@ export const buttonStyles = css`
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 20px;
-    height: 20px;
     flex-shrink: 0;
     overflow: clip;
+  }
+
+  /* Icon sizes per button size */
+  ::slotted([slot='icon-start']),
+  ::slotted([slot='icon-end']),
+  .spinner {
+    width: 20px;
+    height: 20px;
+  }
+
+  :host([size='xs']) ::slotted([slot='icon-start']),
+  :host([size='xs']) ::slotted([slot='icon-end']),
+  :host([size='xs']) .spinner {
+    width: 16px;
+    height: 16px;
+  }
+
+  :host([size='xl']) ::slotted([slot='icon-start']),
+  :host([size='xl']) ::slotted([slot='icon-end']),
+  :host([size='xl']) .spinner {
+    width: 24px;
+    height: 24px;
   }
 
   /* ---- Loading ---- */

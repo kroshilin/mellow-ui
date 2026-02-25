@@ -2,9 +2,15 @@ import { defineConfig } from 'vite'
 import { resolve } from 'path'
 
 export default defineConfig({
+  esbuild: {
+    reserveProps: /^\$/,
+  },
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/index.ts'),
+      entry: [
+        resolve(__dirname, 'src/index.ts'),
+        resolve(__dirname, 'src/components/icon/icons.ts'),
+      ],
       formats: ['es'],
     },
     rollupOptions: {

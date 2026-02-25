@@ -3,7 +3,7 @@ import { customElement, property } from 'lit/decorators.js'
 import { buttonStyles } from './button.styles.js'
 
 export type ButtonVariant = 'primary' | 'secondary' | 'brand' | 'link'
-export type ButtonSize = 'sm' | 'md' | 'lg'
+export type ButtonSize = 'xs' | 'md' | 'xl'
 
 const spinnerIcon = svg`
   <svg viewBox="0 0 20 20" fill="none" width="20" height="20">
