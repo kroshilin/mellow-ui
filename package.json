@@ -1,6 +1,6 @@
 {
   "name": "@mellow.io/ds",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Mellow Design System — Web Components built with Lit",
   "type": "module",
   "main": "./dist/index.js",
@@ -24,6 +24,7 @@
     "./breadcrumb": "./dist/components/breadcrumb/index.js",
     "./button": "./dist/components/button/index.js",
     "./card": "./dist/components/card/index.js",
+    "./date-range-select": "./dist/components/date-range-select/index.js",
     "./datepicker": "./dist/components/datepicker/index.js",
     "./checkbox": "./dist/components/checkbox/index.js",
     "./dialog": "./dist/components/dialog/index.js",
