@@ -149,6 +149,11 @@ export const tabsStyles = css`
     text-align: center;
   }
 
+  .tab.selected .tab-counter {
+    background-color: var(--mellow-colors-primary-mellow-orange, #ff6f23);
+    color: var(--mellow-text-inverse, #ffffff);
+  }
+
   :host([size='md']) .tab-counter {
     min-width: 22px;
     padding: var(--mellow-space-0-5, 2px) var(--mellow-space-1-5, 6px);

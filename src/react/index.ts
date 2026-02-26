@@ -13,6 +13,7 @@ import { MellowSelect } from '../components/select/select.js'
 import { MellowOption } from '../components/select/option.js'
 import { MellowFormField } from '../components/form-field/form-field.js'
 import { MellowDatepicker } from '../components/datepicker/datepicker.js'
+import { MellowDateRangeSelect } from '../components/date-range-select/date-range-select.js'
 
 // Primitives
 import { MellowIcon } from '../components/icon/icon.js'
@@ -147,6 +148,15 @@ export const MellowDatepickerReact = createComponent({
   events: {
     onMellowChange: 'mellow-change' as EventName<CustomEvent<{ value: string }>>,
     onMellowSelect: 'mellow-select' as EventName<CustomEvent<{ value: string }>>,
+  },
+})
+
+export const MellowDateRangeSelectReact = createComponent({
+  tagName: 'mellow-date-range-select',
+  elementClass: MellowDateRangeSelect,
+  react: React,
+  events: {
+    onMellowChange: 'mellow-change' as EventName<CustomEvent<{ value: string }>>,
   },
 })
 

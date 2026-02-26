@@ -7,3 +7,4 @@ coverage/
 src/tokens/generated/
 .idea
 debug-storybook.log
+.playwright-mcp

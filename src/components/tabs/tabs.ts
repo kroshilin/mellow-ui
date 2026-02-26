@@ -17,6 +17,9 @@ export class MellowTabs extends LitElement {
   @property({ reflect: true })
   size: TabsSize = 'lg'
 
+  @property({ type: Boolean, reflect: true })
+  settings = false
+
   @state()
   private _tabs: MellowTab[] = []
 
@@ -141,6 +144,7 @@ export class MellowTabs extends LitElement {
             'icon-only': tab.configuration === 'icon-only',
           }
           return html`
+            ${this.settings && i === 1 ? html`<div class="settings-spacer"></div>` : nothing}
             <button
               class=${classMap(tabClasses)}
               role="tab"
